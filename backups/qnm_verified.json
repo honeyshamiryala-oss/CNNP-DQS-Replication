@@ -1,0 +1,1361 @@
+{
+    "timestamp": "2026-11-27T00:34:33.908658",
+    "switches": {
+        "sw1": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:03",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:03",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 58,
+                    "bytes": 5460,
+                    "source": "00:00:00:00:00:04",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 57,
+                    "bytes": 5362,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:04",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:03",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:03",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:04",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:04",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 89,
+                    "bytes": 6602,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 90,
+                    "rx_bytes": 7864,
+                    "rx_dropped": 0,
+                    "tx_packets": 135,
+                    "tx_bytes": 11238,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.768
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 34,
+                    "rx_bytes": 2556,
+                    "rx_dropped": 0,
+                    "tx_packets": 80,
+                    "tx_bytes": 6016,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "3",
+                    "rx_packets": 106,
+                    "rx_bytes": 9052,
+                    "rx_dropped": 0,
+                    "tx_packets": 124,
+                    "tx_bytes": 10392,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.768
+                }
+            ]
+        },
+        "sw2": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:03",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:03",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 58,
+                    "bytes": 5460,
+                    "source": "00:00:00:00:00:04",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 57,
+                    "bytes": 5362,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:04",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 86,
+                    "bytes": 6408,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 135,
+                    "rx_bytes": 11238,
+                    "rx_dropped": 0,
+                    "tx_packets": 90,
+                    "tx_bytes": 7864,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.768
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 82,
+                    "rx_bytes": 7304,
+                    "rx_dropped": 0,
+                    "tx_packets": 147,
+                    "tx_bytes": 12174,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.768
+                }
+            ]
+        },
+        "sw3": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:03",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:03",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:04",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:04",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 85,
+                    "bytes": 6326,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 80,
+                    "rx_bytes": 6016,
+                    "rx_dropped": 0,
+                    "tx_packets": 34,
+                    "tx_bytes": 2556,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 27,
+                    "rx_bytes": 2082,
+                    "rx_dropped": 0,
+                    "tx_packets": 91,
+                    "tx_bytes": 6866,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw4": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:03",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:03",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 58,
+                    "bytes": 5460,
+                    "source": "00:00:00:00:00:04",
+                    "destination": "00:00:00:00:00:01",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 57,
+                    "bytes": 5362,
+                    "source": "00:00:00:00:00:01",
+                    "destination": "00:00:00:00:00:04",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:03",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:03",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:04",
+                    "destination": "00:00:00:00:00:02",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:02",
+                    "destination": "00:00:00:00:00:04",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:04",
+                    "destination": "00:00:00:00:00:03",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:03",
+                    "destination": "00:00:00:00:00:04",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 88,
+                    "bytes": 6512,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 124,
+                    "rx_bytes": 10392,
+                    "rx_dropped": 0,
+                    "tx_packets": 106,
+                    "tx_bytes": 9052,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.768
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 26,
+                    "rx_bytes": 1992,
+                    "rx_dropped": 0,
+                    "tx_packets": 90,
+                    "tx_bytes": 6776,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "3",
+                    "rx_packets": 80,
+                    "rx_bytes": 7128,
+                    "rx_dropped": 0,
+                    "tx_packets": 144,
+                    "tx_bytes": 11908,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.768
+                }
+            ]
+        },
+        "sw5": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:07",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:07",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:08",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:08",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:07",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:07",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:08",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:08",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 86,
+                    "bytes": 6276,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 34,
+                    "rx_bytes": 2532,
+                    "rx_dropped": 0,
+                    "tx_packets": 78,
+                    "tx_bytes": 5800,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 34,
+                    "rx_bytes": 2532,
+                    "rx_dropped": 0,
+                    "tx_packets": 76,
+                    "tx_bytes": 5624,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "3",
+                    "rx_packets": 49,
+                    "rx_bytes": 3634,
+                    "rx_dropped": 0,
+                    "tx_packets": 69,
+                    "tx_bytes": 5126,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw6": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:07",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:07",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:08",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:08",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 84,
+                    "bytes": 6172,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 78,
+                    "rx_bytes": 5800,
+                    "rx_dropped": 0,
+                    "tx_packets": 34,
+                    "tx_bytes": 2532,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 26,
+                    "rx_bytes": 1992,
+                    "rx_dropped": 0,
+                    "tx_packets": 91,
+                    "tx_bytes": 6806,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw7": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:07",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:07",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:08",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:08",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 82,
+                    "bytes": 5996,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 76,
+                    "rx_bytes": 5624,
+                    "rx_dropped": 0,
+                    "tx_packets": 34,
+                    "tx_bytes": 2532,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 26,
+                    "rx_bytes": 1992,
+                    "rx_dropped": 0,
+                    "tx_packets": 88,
+                    "tx_bytes": 6560,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw8": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:07",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:07",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:08",
+                    "destination": "00:00:00:00:00:05",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:05",
+                    "destination": "00:00:00:00:00:08",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:07",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:07",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:08",
+                    "destination": "00:00:00:00:00:06",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:06",
+                    "destination": "00:00:00:00:00:08",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:08",
+                    "destination": "00:00:00:00:00:07",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:07",
+                    "destination": "00:00:00:00:00:08",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 85,
+                    "bytes": 6186,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 69,
+                    "rx_bytes": 5126,
+                    "rx_dropped": 0,
+                    "tx_packets": 49,
+                    "tx_bytes": 3634,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 26,
+                    "rx_bytes": 1992,
+                    "rx_dropped": 0,
+                    "tx_packets": 88,
+                    "tx_bytes": 6536,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "3",
+                    "rx_packets": 27,
+                    "rx_bytes": 2082,
+                    "rx_dropped": 0,
+                    "tx_packets": 87,
+                    "tx_bytes": 6470,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw9": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0b",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0b",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0c",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0c",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0b",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:0b",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0c",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:0c",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 88,
+                    "bytes": 6496,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 34,
+                    "rx_bytes": 2532,
+                    "rx_dropped": 0,
+                    "tx_packets": 79,
+                    "tx_bytes": 5934,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 35,
+                    "rx_bytes": 2642,
+                    "rx_dropped": 0,
+                    "tx_packets": 78,
+                    "tx_bytes": 5820,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "3",
+                    "rx_packets": 50,
+                    "rx_bytes": 3744,
+                    "rx_dropped": 0,
+                    "tx_packets": 70,
+                    "tx_bytes": 5236,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw10": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0b",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0b",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0c",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0c",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 85,
+                    "bytes": 6306,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 79,
+                    "rx_bytes": 5934,
+                    "rx_dropped": 0,
+                    "tx_packets": 34,
+                    "tx_bytes": 2532,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 25,
+                    "rx_bytes": 1906,
+                    "rx_dropped": 0,
+                    "tx_packets": 91,
+                    "tx_bytes": 6870,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw11": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0b",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:0b",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0c",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:0c",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 84,
+                    "bytes": 6216,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 78,
+                    "rx_bytes": 5820,
+                    "rx_dropped": 0,
+                    "tx_packets": 35,
+                    "tx_bytes": 2642,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 27,
+                    "rx_bytes": 2082,
+                    "rx_dropped": 0,
+                    "tx_packets": 90,
+                    "tx_bytes": 6760,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        },
+        "sw12": {
+            "flows": [
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0b",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0b",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0c",
+                    "destination": "00:00:00:00:00:09",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:09",
+                    "destination": "00:00:00:00:00:0c",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0b",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "2",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:0b",
+                    "input_port": "1",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0c",
+                    "destination": "00:00:00:00:00:0a",
+                    "input_port": "3",
+                    "output_port": "1"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:0a",
+                    "destination": "00:00:00:00:00:0c",
+                    "input_port": "1",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 3,
+                    "bytes": 238,
+                    "source": "00:00:00:00:00:0c",
+                    "destination": "00:00:00:00:00:0b",
+                    "input_port": "3",
+                    "output_port": "2"
+                },
+                {
+                    "packets": 2,
+                    "bytes": 140,
+                    "source": "00:00:00:00:00:0b",
+                    "destination": "00:00:00:00:00:0c",
+                    "input_port": "2",
+                    "output_port": "3"
+                },
+                {
+                    "packets": 88,
+                    "bytes": 6496,
+                    "source": null,
+                    "destination": null,
+                    "input_port": null,
+                    "output_port": null
+                }
+            ],
+            "ports": [
+                {
+                    "port": "LOCAL",
+                    "rx_packets": 0,
+                    "rx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_packets": 0,
+                    "tx_bytes": 0,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "1",
+                    "rx_packets": 70,
+                    "rx_bytes": 5236,
+                    "rx_dropped": 0,
+                    "tx_packets": 50,
+                    "tx_bytes": 3744,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "2",
+                    "rx_packets": 26,
+                    "rx_bytes": 1992,
+                    "rx_dropped": 0,
+                    "tx_packets": 90,
+                    "tx_bytes": 6740,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                },
+                {
+                    "port": "3",
+                    "rx_packets": 27,
+                    "rx_bytes": 2082,
+                    "rx_dropped": 0,
+                    "tx_packets": 91,
+                    "tx_bytes": 6846,
+                    "tx_dropped": 0,
+                    "throughput_kbps": 0.0
+                }
+            ]
+        }
+    }
+}

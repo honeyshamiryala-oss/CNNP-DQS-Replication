@@ -1,0 +1,16 @@
+                              precision    recall  f1-score   support
+
+           0:Network Control       1.00      1.00      1.00        20
+                      1:VoIP       1.00      1.00      1.00        20
+2:Multimedia Streaming Video       0.50      0.60      0.55        20
+     3:Mission Critical Data       1.00      1.00      1.00        20
+                 4:Signaling       1.00      1.00      1.00        20
+  5:Network Management (OAM)       0.87      0.65      0.74        20
+        6:Transactional Data       0.50      0.40      0.44        20
+                 7:Bulk Data       0.72      0.90      0.80        20
+           8:Scavenger (p2p)       1.00      1.00      1.00        20
+               9:Best Effort       1.00      1.00      1.00        20
+
+                    accuracy                           0.85       200
+                   macro avg       0.86      0.86      0.85       200
+                weighted avg       0.86      0.85      0.85       200

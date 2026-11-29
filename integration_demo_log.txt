@@ -1,0 +1,16 @@
+/usr/lib/python3/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (150) reached and the optimization hasn't converged yet.
+  warnings.warn(
+DNC metrics (synthetic dataset):
+        model  accuracy  precision_weighted  recall_weighted  f1_weighted
+PAA_DNN_meta     0.875            0.877485            0.875     0.872730
+RandomForest     0.865            0.867121            0.865     0.864442
+DecisionTree     0.855            0.858667            0.855     0.853276
+         KNN     0.675            0.679641            0.675     0.669898
+Using included DQS checkpoint: models/dqs/dqs_agent.pt
+{
+  "mode": "offline simulation",
+  "synthetic_flows": 800,
+  "integrated_decisions": 20,
+  "dnc_top_demo_model": "PAA_DNN_meta",
+  "note": "Not live network measurements and not a reproduction of the paper's reported results."
+}

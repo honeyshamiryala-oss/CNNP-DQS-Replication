@@ -1,0 +1,8 @@
+{
+  "episodes_executed": 25,
+  "steps_per_episode": 250,
+  "seed": 42,
+  "status": "partial training run for build validation; full paper Table 6 schedule is 250 episodes x 250 steps",
+  "hyperparameters": "Table 6 values from paper: gamma=0.1, learning_rate=0.1, epsilon 1.0->0.02, decay 0.0025, replay 10000, warmup 300, batch 20, target update 200",
+  "source": "synthetic QNM candidate-path simulator"
+}

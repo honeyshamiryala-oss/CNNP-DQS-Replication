@@ -1,0 +1,7 @@
+{
+  "mode": "offline simulation",
+  "synthetic_flows": 800,
+  "integrated_decisions": 20,
+  "dnc_top_demo_model": "PAA_DNN_meta",
+  "note": "Not live network measurements and not a reproduction of the paper's reported results."
+}

@@ -1,0 +1,2 @@
+78dbb282-72dd-46a7-9b7d-aadf08c3eb53
+    ovs_version: "3.7.1"

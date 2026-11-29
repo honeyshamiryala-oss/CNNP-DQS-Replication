@@ -1,0 +1,15 @@
+/usr/lib/python3/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:781: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.
+  warnings.warn(
+test_agent_training_and_checkpoint (test_project.TestProject.test_agent_training_and_checkpoint) ... ok
+test_baselines (test_project.TestProject.test_baselines) ... ok
+test_dataset_load_and_features (test_project.TestProject.test_dataset_load_and_features) ... ok
+test_dnc_models_and_prediction (test_project.TestProject.test_dnc_models_and_prediction) ... ok
+test_full_offline_integration (test_project.TestProject.test_full_offline_integration) ... ok
+test_live_adapter_and_dpid (test_project.TestProject.test_live_adapter_and_dpid) ... ok
+test_qnm_metrics (test_project.TestProject.test_qnm_metrics) ... ok
+test_reward_eq24_shape_and_cos_queue (test_project.TestProject.test_reward_eq24_shape_and_cos_queue) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.047s
+
+OK

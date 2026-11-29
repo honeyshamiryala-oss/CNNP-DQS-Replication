@@ -1,0 +1,1409 @@
+{
+    "timestamp": "2026-11-27T16:09:21.536541",
+    "switches": {
+        "8": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2243,
+                    "bytes": 134580,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:07', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:07'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:08', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:08'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:07', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:07'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:08', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:08'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:08', 'eth_dst': '00:00:00:00:00:07'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:07', 'eth_dst': '00:00:00:00:00:08'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 23,
+                    "bytes": 1442,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2299,
+                    "tx_packets": 2297,
+                    "rx_bytes": 138568,
+                    "tx_bytes": 138428,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 52,
+                    "tx_packets": 2295,
+                    "rx_bytes": 3544,
+                    "tx_bytes": 138252,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "rx_packets": 53,
+                    "tx_packets": 2297,
+                    "rx_bytes": 3630,
+                    "tx_bytes": 138412,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37260,
+                    "tx_packets": 621,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "6": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2243,
+                    "bytes": 134580,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 14,
+                    "bytes": 1148,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 13,
+                    "bytes": 1050,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:07', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:07'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:08', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:08'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 19,
+                    "bytes": 1162,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2301,
+                    "tx_packets": 2294,
+                    "rx_bytes": 138792,
+                    "tx_bytes": 138386,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 62,
+                    "tx_packets": 2304,
+                    "rx_bytes": 4420,
+                    "tx_bytes": 139042,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37330,
+                    "tx_packets": 622,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "12": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2243,
+                    "bytes": 134580,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0b', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0b'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:0c', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0c'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0b', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:0b'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:0c', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:0c'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:0c', 'eth_dst': '00:00:00:00:00:0b'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0b', 'eth_dst': '00:00:00:00:00:0c'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 24,
+                    "bytes": 1512,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2299,
+                    "tx_packets": 2297,
+                    "rx_bytes": 138568,
+                    "tx_bytes": 138428,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 53,
+                    "tx_packets": 2296,
+                    "rx_bytes": 3614,
+                    "tx_bytes": 138322,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "rx_packets": 53,
+                    "tx_packets": 2296,
+                    "rx_bytes": 3630,
+                    "tx_bytes": 138322,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37400,
+                    "tx_packets": 623,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "9": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 6728,
+                    "bytes": 403680,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 17,
+                    "bytes": 1274,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 16,
+                    "bytes": 1176,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:0b', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0b'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:0c', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0c'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:0b', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:0b'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:0c', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:0c'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 24,
+                    "bytes": 1502,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2297,
+                    "tx_packets": 2303,
+                    "rx_bytes": 138512,
+                    "tx_bytes": 138848,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 2297,
+                    "tx_packets": 2304,
+                    "rx_bytes": 138512,
+                    "tx_bytes": 138918,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "rx_packets": 2297,
+                    "tx_packets": 2299,
+                    "rx_bytes": 138428,
+                    "tx_bytes": 138568,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37600,
+                    "tx_packets": 626,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "queue_id": 0,
+                    "tx_bytes": 37600,
+                    "tx_packets": 626,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "queue_id": 0,
+                    "tx_bytes": 37600,
+                    "tx_packets": 626,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "1": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 6729,
+                    "bytes": 403740,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 180,
+                    "bytes": 13405,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 180,
+                    "bytes": 6356308,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:03', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:03'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 12,
+                    "bytes": 896,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:04', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 11,
+                    "bytes": 798,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:04'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:03', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:03'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:04', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:04'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 23,
+                    "bytes": 1442,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2465,
+                    "tx_packets": 2471,
+                    "rx_bytes": 6493952,
+                    "tx_bytes": 151357,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 2460,
+                    "tx_packets": 2467,
+                    "rx_bytes": 150643,
+                    "tx_bytes": 6493980,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "rx_packets": 2301,
+                    "tx_packets": 2304,
+                    "rx_bytes": 138736,
+                    "tx_bytes": 138946,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 129753,
+                    "tx_packets": 2120,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "queue_id": 0,
+                    "tx_bytes": 6671732,
+                    "tx_packets": 5032,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "queue_id": 0,
+                    "tx_bytes": 37530,
+                    "tx_packets": 625,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "7": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2243,
+                    "bytes": 134580,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 14,
+                    "bytes": 1148,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 13,
+                    "bytes": 1050,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:07', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:07'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:08', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:08'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 19,
+                    "bytes": 1162,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2301,
+                    "tx_packets": 2293,
+                    "rx_bytes": 138792,
+                    "tx_bytes": 138316,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 60,
+                    "tx_packets": 2303,
+                    "rx_bytes": 4260,
+                    "tx_bytes": 138972,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37260,
+                    "tx_packets": 621,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "2": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2241,
+                    "bytes": 134460,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 180,
+                    "bytes": 13405,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 180,
+                    "bytes": 6356308,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:03', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:03'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 12,
+                    "bytes": 896,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:04', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 11,
+                    "bytes": 798,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:04'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 20,
+                    "bytes": 1222,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2471,
+                    "tx_packets": 2465,
+                    "rx_bytes": 151357,
+                    "tx_bytes": 6493952,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 240,
+                    "tx_packets": 2472,
+                    "rx_bytes": 6360308,
+                    "tx_bytes": 151457,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 6671672,
+                    "tx_packets": 5031,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "10": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2242,
+                    "bytes": 134520,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 17,
+                    "bytes": 1274,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 16,
+                    "bytes": 1176,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:0b', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0b'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:0c', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0c'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 20,
+                    "bytes": 1222,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2303,
+                    "tx_packets": 2297,
+                    "rx_bytes": 138848,
+                    "tx_bytes": 138512,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 63,
+                    "tx_packets": 2305,
+                    "rx_bytes": 4386,
+                    "tx_bytes": 139018,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37330,
+                    "tx_packets": 622,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "11": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2242,
+                    "bytes": 134520,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 17,
+                    "bytes": 1274,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:09'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 16,
+                    "bytes": 1176,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:09', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:0b', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:0b'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:0c', 'eth_dst': '00:00:00:00:00:0a'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:0a', 'eth_dst': '00:00:00:00:00:0c'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 20,
+                    "bytes": 1222,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2304,
+                    "tx_packets": 2297,
+                    "rx_bytes": 138918,
+                    "tx_bytes": 138512,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 63,
+                    "tx_packets": 2306,
+                    "rx_bytes": 4370,
+                    "tx_bytes": 139108,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37400,
+                    "tx_packets": 623,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "5": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 6726,
+                    "bytes": 403560,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 14,
+                    "bytes": 1148,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 13,
+                    "bytes": 1050,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:07', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:07'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:08', 'eth_dst': '00:00:00:00:00:05'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:05', 'eth_dst': '00:00:00:00:00:08'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:07', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:07'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:08', 'eth_dst': '00:00:00:00:00:06'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:06', 'eth_dst': '00:00:00:00:00:08'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 26,
+                    "bytes": 1622,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2294,
+                    "tx_packets": 2301,
+                    "rx_bytes": 138386,
+                    "tx_bytes": 138792,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 2293,
+                    "tx_packets": 2301,
+                    "rx_bytes": 138316,
+                    "tx_bytes": 138792,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "rx_packets": 2297,
+                    "tx_packets": 2299,
+                    "rx_bytes": 138428,
+                    "tx_bytes": 138568,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37390,
+                    "tx_packets": 623,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "queue_id": 0,
+                    "tx_bytes": 37460,
+                    "tx_packets": 624,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "queue_id": 0,
+                    "tx_bytes": 37460,
+                    "tx_packets": 624,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "4": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2242,
+                    "bytes": 134520,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:03', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:03'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 12,
+                    "bytes": 896,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:04', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 11,
+                    "bytes": 798,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:04'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:03', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:03'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:04', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:04'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 3, 'eth_src': '00:00:00:00:00:04', 'eth_dst': '00:00:00:00:00:03'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:03', 'eth_dst': '00:00:00:00:00:04'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 24,
+                    "bytes": 1502,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2304,
+                    "tx_packets": 2301,
+                    "rx_bytes": 138946,
+                    "tx_bytes": 138736,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 53,
+                    "tx_packets": 2294,
+                    "rx_bytes": 3634,
+                    "tx_bytes": 138192,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 3,
+                    "rx_packets": 58,
+                    "tx_packets": 2299,
+                    "rx_bytes": 4012,
+                    "tx_bytes": 138570,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 37260,
+                    "tx_packets": 621,
+                    "tx_errors": 0
+                }
+            ]
+        },
+        "3": {
+            "flows": [
+                {
+                    "priority": 65535,
+                    "packets": 2242,
+                    "bytes": 134520,
+                    "match": "OFPMatch(oxm_fields={'eth_dst': '01:80:c2:00:00:0e', 'eth_type': 35020})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 180,
+                    "bytes": 13405,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:01'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 180,
+                    "bytes": 6356308,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:01', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:03', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:03'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 7,
+                    "bytes": 518,
+                    "match": "OFPMatch(oxm_fields={'in_port': 1, 'eth_src': '00:00:00:00:00:04', 'eth_dst': '00:00:00:00:00:02'})"
+                },
+                {
+                    "priority": 1,
+                    "packets": 6,
+                    "bytes": 420,
+                    "match": "OFPMatch(oxm_fields={'in_port': 2, 'eth_src': '00:00:00:00:00:02', 'eth_dst': '00:00:00:00:00:04'})"
+                },
+                {
+                    "priority": 0,
+                    "packets": 20,
+                    "bytes": 1222,
+                    "match": "OFPMatch(oxm_fields={})"
+                }
+            ],
+            "ports": [
+                {
+                    "port": 4294967294,
+                    "rx_packets": 0,
+                    "tx_packets": 0,
+                    "rx_bytes": 0,
+                    "tx_bytes": 0,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 1,
+                    "rx_packets": 2467,
+                    "tx_packets": 2460,
+                    "rx_bytes": 6493980,
+                    "tx_bytes": 150643,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                },
+                {
+                    "port": 2,
+                    "rx_packets": 226,
+                    "tx_packets": 2469,
+                    "rx_bytes": 16517,
+                    "tx_bytes": 6494170,
+                    "rx_dropped": 0,
+                    "tx_dropped": 0,
+                    "rx_errors": 0,
+                    "tx_errors": 0
+                }
+            ],
+            "queues": [
+                {
+                    "port": 1,
+                    "queue_id": 0,
+                    "tx_bytes": 46521,
+                    "tx_packets": 755,
+                    "tx_errors": 0
+                }
+            ]
+        }
+    }
+}

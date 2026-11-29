@@ -1,0 +1,6 @@
+{
+  "mode": "offline_simulation",
+  "flows": 20,
+  "controller_decisions": 20,
+  "warning": "All QNM values are synthetic; controller actions are simulated."
+}

@@ -1,0 +1,12 @@
+{
+  "0": "Network Control",
+  "1": "VoIP",
+  "2": "Multimedia Streaming Video",
+  "3": "Mission Critical Data",
+  "4": "Signaling",
+  "5": "Network Management (OAM)",
+  "6": "Transactional Data",
+  "7": "Bulk Data",
+  "8": "Scavenger (p2p)",
+  "9": "Best Effort"
+}

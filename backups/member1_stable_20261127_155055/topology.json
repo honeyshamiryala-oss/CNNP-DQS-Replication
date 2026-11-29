@@ -1,0 +1,127 @@
+{
+    "timestamp": "2026-11-27T15:11:10.466667",
+    "switches": [
+        8,
+        6,
+        7,
+        1,
+        5,
+        9,
+        12,
+        3,
+        10,
+        11,
+        4,
+        2
+    ],
+    "links": [
+        {
+            "source": 1,
+            "source_port": 1,
+            "destination": 2,
+            "destination_port": 1
+        },
+        {
+            "source": 1,
+            "source_port": 3,
+            "destination": 4,
+            "destination_port": 1
+        },
+        {
+            "source": 5,
+            "source_port": 2,
+            "destination": 7,
+            "destination_port": 1
+        },
+        {
+            "source": 5,
+            "source_port": 3,
+            "destination": 8,
+            "destination_port": 1
+        },
+        {
+            "source": 5,
+            "source_port": 1,
+            "destination": 6,
+            "destination_port": 1
+        },
+        {
+            "source": 9,
+            "source_port": 1,
+            "destination": 10,
+            "destination_port": 1
+        },
+        {
+            "source": 9,
+            "source_port": 2,
+            "destination": 11,
+            "destination_port": 1
+        },
+        {
+            "source": 1,
+            "source_port": 2,
+            "destination": 3,
+            "destination_port": 1
+        },
+        {
+            "source": 8,
+            "source_port": 1,
+            "destination": 5,
+            "destination_port": 3
+        },
+        {
+            "source": 6,
+            "source_port": 1,
+            "destination": 5,
+            "destination_port": 1
+        },
+        {
+            "source": 7,
+            "source_port": 1,
+            "destination": 5,
+            "destination_port": 2
+        },
+        {
+            "source": 9,
+            "source_port": 3,
+            "destination": 12,
+            "destination_port": 1
+        },
+        {
+            "source": 12,
+            "source_port": 1,
+            "destination": 9,
+            "destination_port": 3
+        },
+        {
+            "source": 10,
+            "source_port": 1,
+            "destination": 9,
+            "destination_port": 1
+        },
+        {
+            "source": 11,
+            "source_port": 1,
+            "destination": 9,
+            "destination_port": 2
+        },
+        {
+            "source": 3,
+            "source_port": 1,
+            "destination": 1,
+            "destination_port": 2
+        },
+        {
+            "source": 2,
+            "source_port": 1,
+            "destination": 1,
+            "destination_port": 1
+        },
+        {
+            "source": 4,
+            "source_port": 1,
+            "destination": 1,
+            "destination_port": 3
+        }
+    ]
+}

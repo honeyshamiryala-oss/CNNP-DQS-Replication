@@ -1,0 +1,83 @@
+{
+  "flow_id": "live-4dd6d39ffe",
+  "mode": "live_openflow",
+  "dnc": {
+    "cos_id": 5,
+    "cos_name": "Network Management (OAM)",
+    "confidence": 0.5529346684525628,
+    "probabilities": {
+      "0": 0.01462992084371283,
+      "1": 0.012571417854682743,
+      "2": 0.005680662158015153,
+      "3": 0.004733021653759198,
+      "4": 0.013063925507326261,
+      "5": 0.5529346684525628,
+      "6": 0.0072662134140821675,
+      "7": 0.3197214292167354,
+      "8": 0.004145184097645818,
+      "9": 0.06525355680147775
+    }
+  },
+  "dqs_action": 0,
+  "path": [
+    "2",
+    "1",
+    "3"
+  ],
+  "metrics": {
+    "available_bandwidth_mbps": 9.999664766176902,
+    "delay_ms": 0.144,
+    "packet_loss_pct": 0.0,
+    "dropped_packets_pct": 0.0,
+    "queue_rates_pct": [
+      100.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "utilization_pct": 0.0033523382309731103,
+    "throughput_mbps": 0.0002873432769405524,
+    "hop_count": 3
+  },
+  "controller_result": {
+    "installed": true,
+    "mode": "live_openflow",
+    "flow_id": "live-4dd6d39ffe",
+    "path_id": "live-2-1-3",
+    "nodes": [
+      2,
+      1,
+      3
+    ],
+    "switch_rules": [
+      {
+        "dpid": 2,
+        "out_port": 1
+      },
+      {
+        "dpid": 1,
+        "out_port": 2
+      },
+      {
+        "dpid": 3,
+        "out_port": 2
+      }
+    ]
+  },
+  "measurement_provenance": {
+    "bandwidth": "live OpenFlow port counter deltas",
+    "drops": "live OpenFlow port counter deltas",
+    "delay": "externally supplied active measurement",
+    "packet_loss": "externally supplied active measurement",
+    "queue_0": "live queue counters where available",
+    "queues_1_to_9": "unavailable; zero-valued model placeholders",
+    "candidate_count": 1,
+    "alternative_path_optimization": false
+  }
+}

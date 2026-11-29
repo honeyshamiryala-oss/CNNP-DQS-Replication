@@ -1,0 +1,94 @@
+{
+  "seed": 42,
+  "dnc": {
+    "dataset_path": "datasets/synthetic_dnc_flows.csv",
+    "target_column": "cos_id",
+    "features": [
+      "protocol",
+      "src_port",
+      "des_port",
+      "src_packets",
+      "src_bytes",
+      "des_packets",
+      "des_bytes"
+    ],
+    "test_size": 0.25,
+    "random_state": 15,
+    "knn_neighbors": 3,
+    "rf_estimators": 120,
+    "rf_max_depth": 10,
+    "meta_hidden_layer_sizes": [
+      32
+    ],
+    "meta_max_iter": 150,
+    "mice_elephant_threshold_bytes": 100000
+  },
+  "qnm": {
+    "sample_interval_seconds": 1.0,
+    "link_capacity_mbps": 10.0,
+    "normalization_range": [
+      0.0,
+      100.0
+    ],
+    "simulation_seed": 42,
+    "monitor_interval_seconds": 10,
+    "topology_discovery_interval_seconds": 5,
+    "delay_detection_interval_seconds": 8,
+    "section_4_2_reported_intervals_ms": {
+      "topology_discovery": 5,
+      "monitoring": 10,
+      "delay_detection": 8
+    },
+    "table_5_reported_intervals_seconds": {
+      "topology_discovery": 5,
+      "monitoring": 10,
+      "delay_detection": 8
+    },
+    "interval_note": "Paper Section 4.2 and Table 5 disagree on units; Table 5 lists seconds. Verify with project supervisor before live reproduction."
+  },
+  "dqs": {
+    "max_candidate_paths": 4,
+    "queue_count": 10,
+    "gamma": 0.1,
+    "learning_rate": 0.1,
+    "epsilon_max": 1.0,
+    "epsilon_min": 0.02,
+    "epsilon_decay_per_update": 0.0025,
+    "replay_capacity": 10000,
+    "replay_warmup": 300,
+    "batch_size": 20,
+    "target_update_frequency": 200,
+    "hidden_neurons": 50,
+    "episodes": 250,
+    "steps_per_episode": 250,
+    "weights": {
+      "bandwidth": 0.2,
+      "delay": 0.2,
+      "packet_loss": 0.2,
+      "dropped_packets": 0.2,
+      "queue_rate": 0.2
+    },
+    "metric_bounds": {
+      "bandwidth_mbps": [
+        0.0,
+        10.0
+      ],
+      "delay_ms": [
+        0.0,
+        250.0
+      ],
+      "packet_loss_pct": [
+        0.0,
+        100.0
+      ],
+      "dropped_packets": [
+        0.0,
+        1000.0
+      ],
+      "queue_rate_pct": [
+        0.0,
+        100.0
+      ]
+    }
+  }
+}

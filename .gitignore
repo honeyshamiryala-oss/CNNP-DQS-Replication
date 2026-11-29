@@ -1,0 +1,14 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Duplicate imported project copies
+incoming/
+
+# Temporary and editor files
+*.tmp
+*.bak
+.DS_Store
+.vscode/
+.idea/
